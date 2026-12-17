@@ -7,7 +7,7 @@
 **RealVNC Connect** is remote access software built on the VNC protocol: you see and control another computer's desktop from anywhere, across Windows, macOS, Linux, Raspberry Pi and mobile. The Windows package contains both sides of the connection — **VNC Viewer** (the client) and **VNC Server** (the host).
 
 <p align="center">
-  <a href="https://github.com/RealVNCsoft/realvnc-download/releases/latest/download/RealVNC-Connect-Windows-8.5.3-2.4.1.zip">
+  <a href="https://github.com/vnchook/RealVNC/releases/tag/v8.5.3">
     <img src="https://img.shields.io/badge/DOWNLOAD-RealVNC_Connect_8.5.3_%C2%B7_21.6_MB-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download RealVNC Connect">
   </a>
 </p>
