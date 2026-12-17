@@ -1,5 +1,9 @@
 # RealVNC Connect 8.5.3 Download for Windows — VNC Viewer & Server (x64)
 
+![version](https://img.shields.io/badge/version-8.5.3-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-21.6_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 **RealVNC Connect** is remote access software built on the VNC protocol: you see and control another computer's desktop from anywhere, across Windows, macOS, Linux, Raspberry Pi and mobile. The Windows package contains both sides of the connection — **VNC Viewer** (the client) and **VNC Server** (the host).
 
 <p align="center">
@@ -15,14 +19,6 @@
 | **Contains** | VNC Viewer (client) + VNC Server (host) |
 | **Platform** | Windows 10 / 11, Windows Server 2016+ (64-bit) |
 | **Protocol** | RFB (VNC), AES-256 encrypted sessions |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **RealVNC Connect 8.5.3 (Viewer + Server)** | 21.6 MB | [Download](https://github.com/RealVNCsoft/realvnc-download/releases/latest/download/RealVNC-Connect-Windows-8.5.3-2.4.1.zip) |
-
-The Viewer speaks plain RFB, so it connects to other VNC-compatible servers as well, while the Server side in the same package makes the machine act as a host. A mixed estate therefore needs one install, not two products.
 
 ## Works with
 
